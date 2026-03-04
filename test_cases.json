@@ -1,0 +1,78 @@
+{
+  "test_suite": "CMIS Firmware Regression Suite",
+  "version": "1.0",
+  "test_cases": [
+    {
+      "id": "TC001",
+      "name": "Module State Register",
+      "cmis_version": "4.0",
+      "register": "ModuleState",
+      "address": "0x03",
+      "expected_value": "0x01",
+      "description": "Verify module is in Ready state"
+    },
+    {
+      "id": "TC002",
+      "name": "Temperature MSB",
+      "cmis_version": "4.0",
+      "register": "Temp_MSB",
+      "address": "0x0E",
+      "expected_value": "0x19",
+      "description": "Module temperature MSB should be within operating range"
+    },
+    {
+      "id": "TC003",
+      "name": "Temperature LSB",
+      "cmis_version": "4.0",
+      "register": "Temp_LSB",
+      "address": "0x0F",
+      "expected_value": "0x00",
+      "description": "Module temperature LSB"
+    },
+    {
+      "id": "TC004",
+      "name": "TX Power High Alarm",
+      "cmis_version": "5.3",
+      "register": "TxPwrHighAlarm",
+      "address": "0x95",
+      "expected_value": "0x00",
+      "description": "No TX power high alarm should be active"
+    },
+    {
+      "id": "TC005",
+      "name": "RX Power Low Warning",
+      "cmis_version": "5.3",
+      "register": "RxPwrLowWarn",
+      "address": "0x96",
+      "expected_value": "0x00",
+      "description": "No RX power low warning should be active"
+    },
+    {
+      "id": "TC006",
+      "name": "Data Path State",
+      "cmis_version": "5.3",
+      "register": "DataPathState",
+      "address": "0x28",
+      "expected_value": "0x44",
+      "description": "Data path should be in Activated state"
+    },
+    {
+      "id": "TC007",
+      "name": "Vendor Name Register",
+      "cmis_version": "4.0",
+      "register": "VendorName",
+      "address": "0x81",
+      "expected_value": "0x43",
+      "description": "First byte of vendor name"
+    },
+    {
+      "id": "TC008",
+      "name": "Media Type",
+      "cmis_version": "5.3",
+      "register": "MediaType",
+      "address": "0x85",
+      "expected_value": "0x02",
+      "description": "Media type should indicate SMF"
+    }
+  ]
+}

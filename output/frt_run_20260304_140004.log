@@ -1,0 +1,11 @@
+2026-03-04 14:00:04  INFO      ============================================================
+2026-03-04 14:00:04  INFO      Starting FRT run  |  8 test cases
+2026-03-04 14:00:04  INFO      Device : QSFP-DD-400G-001
+2026-03-04 14:00:04  INFO      FW ver : 2.4.1
+2026-03-04 14:00:04  INFO      ============================================================
+2026-03-04 14:00:04  INFO      [TC001] PASS – Module State Register: actual=0x01 matches expected=0x01
+2026-03-04 14:00:04  INFO      [TC003] PASS – Temperature LSB: actual=0x00 matches expected=0x00
+2026-03-04 14:00:04  INFO      [TC005] PASS – RX Power Low Warning: actual=0x00 matches expected=0x00
+2026-03-04 14:00:04  INFO      [TC006] PASS – Data Path State: actual=0x44 matches expected=0x44
+2026-03-04 14:00:04  INFO      [TC007] PASS – Vendor Name Register: actual=0x43 matches expected=0x43
+2026-03-04 14:00:04  INFO      [TC008] PASS – Media Type: actual=0x02 matches expected=0x02
